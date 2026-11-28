@@ -1,0 +1,18 @@
+Captured from a real run on MySQL 8.0.46 (1,006,272-row Bench_Sales table)
+
+Table	Op	Msg_type	Msg_text
+retail_bi.Bench_Sales	analyze	status	OK
+bench_rows
+1006272
+EXPLAIN
+-> Table scan on <temporary>  (actual time=306..306 rows=12 loops=1)
+    -> Aggregate using temporary table  (actual time=306..306 rows=12 loops=1)
+        -> Filter: (Bench_Sales.sale_date between '2025-12-01' and '2025-12-31')  (cost=101072 rows=111517) (actual time=68.2..295 rows=51538 loops=1)
+            -> Table scan on Bench_Sales  (cost=101072 rows=1e+6) (actual time=0.529..140 rows=1.01e+6 loops=1)
+
+EXPLAIN
+-> Table scan on <temporary>  (actual time=27.1..27.1 rows=12 loops=1)
+    -> Aggregate using temporary table  (actual time=27.1..27.1 rows=12 loops=1)
+        -> Filter: (Bench_Sales.sale_date between '2025-12-01' and '2025-12-31')  (cost=19436 rows=96176) (actual time=0.462..17.1 rows=51538 loops=1)
+            -> Covering index range scan on Bench_Sales using idx_bench_date_store_amount over ('2025-12-01' <= sale_date <= '2025-12-31')  (cost=19436 rows=96176) (actual time=0.458..7.88 rows=51538 loops=1)
+

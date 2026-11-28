@@ -1,0 +1,121 @@
+product_id,sku,product_name,category_id,brand,unit_price,cost_price,launch_date,is_active
+1,SKU-ELE-0001,Zenix 5G Smartphone 128GB,7,Zenix,18999.0,16632.91,2023-05-29,1
+2,SKU-ELE-0002,Zenix 5G Smartphone 256GB,7,Zenix,27999.0,22691.75,2024-06-06,1
+3,SKU-ELE-0003,Aurora Budget Smartphone 64GB,7,Aurora,8999.0,7628.68,2023-08-17,1
+4,SKU-ELE-0004,Aurora Flagship Smartphone 512GB,7,Aurora,64999.0,56593.59,2024-09-12,1
+5,SKU-ELE-0005,Pixelon Foldable Smartphone,7,Pixelon,89999.0,77841.0,2024-04-13,1
+6,SKU-ELE-0006,Aurora 14in Everyday Laptop i5,8,Aurora,52999.0,42649.95,2024-04-08,1
+7,SKU-ELE-0007,Aurora 15.6in Gaming Laptop,8,Aurora,84999.0,69448.67,2024-07-26,1
+8,SKU-ELE-0008,Pixelon 13in Ultrabook,8,Pixelon,74999.0,61912.54,2023-10-05,1
+9,SKU-ELE-0009,Aurora 14in Student Laptop,8,Aurora,34999.0,30176.27,2023-06-02,1
+10,SKU-ELE-0010,Aurora 2-in-1 Convertible Laptop,8,Aurora,61999.0,53498.98,2024-04-26,1
+11,SKU-ELE-0011,Zenix Wireless Earbuds,9,Zenix,1499.0,1278.15,2024-03-21,1
+12,SKU-ELE-0012,Vertex Over-Ear Headphones,9,Vertex,2999.0,2414.11,2023-08-16,1
+13,SKU-ELE-0013,Vertex Bluetooth Speaker,9,Vertex,1999.0,1745.0,2024-11-19,1
+14,SKU-ELE-0014,Pixelon Soundbar 2.1,9,Pixelon,6999.0,5659.48,2023-08-10,1
+15,SKU-ELE-0015,Vertex Neckband Earphones,9,Vertex,899.0,769.51,2024-03-29,1
+16,SKU-ELE-0016,Pixelon 65W Fast Charger,10,Pixelon,1299.0,1040.53,2023-05-25,1
+17,SKU-ELE-0017,Zenix Power Bank 20000mAh,10,Zenix,1799.0,1483.18,2023-09-03,1
+18,SKU-ELE-0018,Pixelon USB-C Cable 3-Pack,10,Pixelon,499.0,424.01,2024-04-24,1
+19,SKU-ELE-0019,Pixelon Wireless Mouse,10,Pixelon,799.0,705.7,2024-01-04,1
+20,SKU-ELE-0020,Vertex Laptop Backpack,10,Vertex,2199.0,1969.46,2023-07-12,1
+21,SKU-FAS-0021,Thread & Co Cotton Casual Shirt,11,Thread & Co,1299.0,803.15,2023-02-25,1
+22,SKU-FAS-0022,StrideCo Slim Fit Jeans,11,StrideCo,1999.0,989.95,2024-05-01,1
+23,SKU-FAS-0023,StrideCo Formal Trousers,11,StrideCo,1799.0,881.01,2024-09-25,1
+24,SKU-FAS-0024,Kaveri Weaves Polo T-Shirt,11,Kaveri Weaves,799.0,398.83,2023-09-10,0
+25,SKU-FAS-0025,StrideCo Winter Jacket,11,StrideCo,3499.0,2015.28,2023-05-06,1
+26,SKU-FAS-0026,Thread & Co Cotton Kurti,12,Thread & Co,999.0,603.2,2023-07-11,1
+27,SKU-FAS-0027,StrideCo Printed Saree,12,StrideCo,2499.0,1183.02,2023-01-25,1
+28,SKU-FAS-0028,UrbanLoom Palazzo Set,12,UrbanLoom,1499.0,902.44,2023-01-11,1
+29,SKU-FAS-0029,Kaveri Weaves Denim Jacket,12,Kaveri Weaves,2299.0,1095.15,2024-08-24,1
+30,SKU-FAS-0030,StrideCo Anarkali Suit,12,StrideCo,3299.0,1704.17,2024-07-09,1
+31,SKU-FAS-0031,Thread & Co Running Shoes,13,Thread & Co,2999.0,1788.38,2023-07-08,1
+32,SKU-FAS-0032,StrideCo Leather Formal Shoes,13,StrideCo,3499.0,2273.37,2023-06-15,1
+33,SKU-FAS-0033,Kaveri Weaves Casual Sneakers,13,Kaveri Weaves,2499.0,1460.01,2024-03-21,1
+34,SKU-FAS-0034,StrideCo Open Sandals,13,StrideCo,899.0,499.37,2024-10-28,1
+35,SKU-FAS-0035,StrideCo Slip-on Loafers,13,StrideCo,1999.0,934.44,2024-08-13,1
+36,SKU-FAS-0036,StrideCo Leather Wallet,14,StrideCo,899.0,467.27,2023-01-05,1
+37,SKU-FAS-0037,Thread & Co Analog Watch,14,Thread & Co,2999.0,1859.65,2023-11-09,1
+38,SKU-FAS-0038,UrbanLoom Sunglasses,14,UrbanLoom,1599.0,1032.29,2023-03-15,1
+39,SKU-FAS-0039,Thread & Co Leather Belt,14,Thread & Co,699.0,366.17,2023-06-22,1
+40,SKU-FAS-0040,UrbanLoom Handbag,14,UrbanLoom,2799.0,1493.71,2023-07-05,1
+41,SKU-HOM-0041,Casa Verde Non-Stick Fry Pan,15,Casa Verde,1099.0,771.5,2024-04-18,1
+42,SKU-HOM-0042,Casa Verde 3L Pressure Cooker,15,Casa Verde,1899.0,1298.53,2024-08-03,1
+43,SKU-HOM-0043,Casa Verde Steel Pot Set,15,Casa Verde,2799.0,2086.18,2024-01-15,1
+44,SKU-HOM-0044,Casa Verde Cast Iron Tawa,15,Casa Verde,1299.0,888.43,2024-08-30,1
+45,SKU-HOM-0045,HomeNest Glass Lunch Box Set,15,HomeNest,899.0,636.52,2024-01-01,1
+46,SKU-HOM-0046,Casa Verde Mixer Grinder,16,Casa Verde,3499.0,2259.77,2023-07-27,1
+47,SKU-HOM-0047,HomeNest Air Fryer,16,HomeNest,5999.0,3671.97,2023-01-16,1
+48,SKU-HOM-0048,Casa Verde Electric Kettle,16,Casa Verde,1299.0,900.6,2023-04-23,1
+49,SKU-HOM-0049,Casa Verde Induction Cooktop,16,Casa Verde,2499.0,1711.44,2024-11-18,1
+50,SKU-HOM-0050,KitchenKraft 20L Microwave Oven,16,KitchenKraft,7999.0,5095.64,2024-11-26,1
+51,SKU-HOM-0051,HomeNest Study Table,17,HomeNest,4999.0,3184.28,2024-09-13,1
+52,SKU-HOM-0052,KitchenKraft Ergonomic Office Chair,17,KitchenKraft,7499.0,4574.31,2023-06-10,1
+53,SKU-HOM-0053,KitchenKraft 5-Tier Bookshelf,17,KitchenKraft,3999.0,2522.07,2025-02-21,1
+54,SKU-HOM-0054,Casa Verde Shoe Rack,17,Casa Verde,1999.0,1475.81,2023-10-26,1
+55,SKU-HOM-0055,KitchenKraft Bedside Table,17,KitchenKraft,2499.0,1725.18,2023-06-24,1
+56,SKU-HOM-0056,KitchenKraft LED String Lights,18,KitchenKraft,599.0,393.56,2023-11-02,1
+57,SKU-HOM-0057,HomeNest Wall Clock,18,HomeNest,1299.0,843.18,2024-08-31,1
+58,SKU-HOM-0058,KitchenKraft Cushion Cover Set,18,KitchenKraft,799.0,506.49,2023-01-22,1
+59,SKU-HOM-0059,Casa Verde Table Lamp,18,Casa Verde,1499.0,1012.65,2024-06-22,1
+60,SKU-HOM-0060,KitchenKraft Wall Art Frame Set,18,KitchenKraft,1999.0,1393.26,2024-05-28,1
+61,SKU-GRO-0061,FreshHarvest Basmati Rice 5kg,19,FreshHarvest,649.0,563.17,2024-08-15,1
+62,SKU-GRO-0062,GoldenGrain Whole Wheat Atta 10kg,19,GoldenGrain,499.0,385.74,2023-10-21,1
+63,SKU-GRO-0063,Annapurna Foods Toor Dal 1kg,19,Annapurna Foods,169.0,127.94,2024-07-02,1
+64,SKU-GRO-0064,FreshHarvest Mustard Oil 1L,19,FreshHarvest,189.0,163.1,2023-09-11,1
+65,SKU-GRO-0065,GoldenGrain Sugar 5kg,19,GoldenGrain,245.0,187.77,2023-01-05,1
+66,SKU-GRO-0066,Annapurna Foods Masala Tea 500g,20,Annapurna Foods,299.0,247.71,2023-07-28,1
+67,SKU-GRO-0067,GoldenGrain Instant Coffee 200g,20,GoldenGrain,449.0,344.06,2024-09-03,1
+68,SKU-GRO-0068,FreshHarvest Assorted Biscuits Pack,20,FreshHarvest,120.0,103.08,2024-05-22,1
+69,SKU-GRO-0069,GoldenGrain Namkeen Mix 1kg,20,GoldenGrain,280.0,232.57,2025-01-16,1
+70,SKU-GRO-0070,FreshHarvest Dark Chocolate Box,20,FreshHarvest,399.0,337.05,2024-08-20,1
+71,SKU-GRO-0071,Annapurna Foods Instant Noodles 12-Pack,21,Annapurna Foods,168.0,138.25,2023-04-08,0
+72,SKU-GRO-0072,Annapurna Foods Pasta 500g,21,Annapurna Foods,99.0,81.95,2023-02-01,1
+73,SKU-GRO-0073,GoldenGrain Ready-to-Eat Meal Kit,21,GoldenGrain,249.0,189.62,2024-09-17,1
+74,SKU-GRO-0074,GoldenGrain Peanut Butter 1kg,21,GoldenGrain,349.0,298.42,2023-05-09,1
+75,SKU-GRO-0075,FreshHarvest Cornflakes 1kg,21,FreshHarvest,389.0,305.68,2023-11-27,1
+76,SKU-GRO-0076,Annapurna Foods Rolled Oats 1kg,22,Annapurna Foods,199.0,149.67,2023-04-22,1
+77,SKU-GRO-0077,Annapurna Foods Mixed Dry Fruits 500g,22,Annapurna Foods,699.0,553.52,2024-07-19,1
+78,SKU-GRO-0078,GoldenGrain Protein Bars Box of 12,22,GoldenGrain,899.0,729.69,2024-04-14,1
+79,SKU-GRO-0079,GoldenGrain Green Tea 100 Bags,22,GoldenGrain,349.0,300.35,2023-12-05,1
+80,SKU-GRO-0080,Annapurna Foods Natural Honey 1kg,22,Annapurna Foods,449.0,353.32,2024-10-10,1
+81,SKU-BEA-0081,PureBloom Vitamin C Serum,23,PureBloom,799.0,339.36,2024-11-17,1
+82,SKU-BEA-0082,PureBloom SPF 50 Sunscreen,23,PureBloom,499.0,264.45,2023-04-03,1
+83,SKU-BEA-0083,PureBloom Daily Moisturizer,23,PureBloom,350.0,142.98,2023-10-17,1
+84,SKU-BEA-0084,Veda Botanics Gentle Face Wash,23,Veda Botanics,249.0,114.51,2023-12-24,1
+85,SKU-BEA-0085,GlowLab Night Repair Cream,23,GlowLab,699.0,408.19,2023-06-11,1
+86,SKU-BEA-0086,GlowLab Argan Shampoo,24,GlowLab,449.0,234.88,2023-09-17,1
+87,SKU-BEA-0087,PureBloom Hair Oil 1L,24,PureBloom,399.0,239.16,2023-07-27,1
+88,SKU-BEA-0088,Veda Botanics Deep Conditioner,24,Veda Botanics,399.0,186.13,2025-04-16,1
+89,SKU-BEA-0089,GlowLab Hair Serum,24,GlowLab,599.0,357.01,2024-11-15,1
+90,SKU-BEA-0090,GlowLab Ionic Hair Dryer,24,GlowLab,1799.0,972.55,2024-03-03,1
+91,SKU-BEA-0091,Veda Botanics Matte Lipstick,25,Veda Botanics,599.0,350.05,2023-11-12,1
+92,SKU-BEA-0092,GlowLab Compact Powder,25,GlowLab,399.0,198.3,2023-12-07,1
+93,SKU-BEA-0093,GlowLab Kajal Pack of 3,25,GlowLab,299.0,166.75,2024-07-23,1
+94,SKU-BEA-0094,GlowLab Liquid Foundation,25,GlowLab,799.0,390.76,2023-11-07,0
+95,SKU-BEA-0095,Veda Botanics Eyeshadow Palette,25,Veda Botanics,999.0,442.48,2023-04-23,1
+96,SKU-BEA-0096,PureBloom Eau de Parfum 100ml,26,PureBloom,1499.0,763.5,2023-06-18,1
+97,SKU-BEA-0097,GlowLab Deodorant Pack of 3,26,GlowLab,399.0,201.8,2024-08-24,1
+98,SKU-BEA-0098,Veda Botanics Beard Trimmer,26,Veda Botanics,1599.0,946.86,2025-03-05,1
+99,SKU-BEA-0099,Veda Botanics Aftershave Lotion,26,Veda Botanics,449.0,253.49,2024-06-16,1
+100,SKU-BEA-0100,PureBloom Body Mist,26,PureBloom,349.0,144.26,2023-08-03,1
+101,SKU-SPO-0101,TrailPeak Yoga Mat,27,TrailPeak,799.0,495.32,2024-04-28,1
+102,SKU-SPO-0102,ProStrike Adjustable Dumbbell Set,27,ProStrike,3999.0,2933.76,2023-04-18,1
+103,SKU-SPO-0103,ProStrike Resistance Bands Set,27,ProStrike,699.0,426.9,2023-05-10,1
+104,SKU-SPO-0104,TrailPeak Skipping Rope,27,TrailPeak,299.0,180.46,2023-12-24,1
+105,SKU-SPO-0105,FitForge Foam Roller,27,FitForge,899.0,573.81,2023-04-04,1
+106,SKU-SPO-0106,ProStrike 2-Person Tent,28,ProStrike,3499.0,2575.06,2023-10-10,1
+107,SKU-SPO-0107,ProStrike 50L Trekking Backpack,28,ProStrike,3299.0,2271.58,2024-02-08,1
+108,SKU-SPO-0108,ProStrike Steel Water Bottle 1L,28,ProStrike,599.0,403.98,2024-02-16,1
+109,SKU-SPO-0109,FitForge Camping Lantern,28,FitForge,899.0,520.08,2024-01-09,1
+110,SKU-SPO-0110,TrailPeak Sleeping Bag,28,TrailPeak,2299.0,1538.66,2024-11-09,1
+111,SKU-SPO-0111,TrailPeak Cricket Bat,29,TrailPeak,2499.0,1853.16,2023-12-28,1
+112,SKU-SPO-0112,TrailPeak Football Size 5,29,TrailPeak,899.0,588.0,2024-04-04,1
+113,SKU-SPO-0113,FitForge Badminton Racket Pair,29,FitForge,1799.0,1019.33,2024-01-25,1
+114,SKU-SPO-0114,FitForge Basketball,29,FitForge,1099.0,678.97,2023-03-12,1
+115,SKU-SPO-0115,FitForge Cricket Ball Set,29,FitForge,699.0,494.29,2025-01-07,1
+116,SKU-SPO-0116,FitForge Dri-Fit T-Shirt,30,FitForge,699.0,459.79,2024-07-14,1
+117,SKU-SPO-0117,ProStrike Track Pants,30,ProStrike,999.0,642.74,2023-02-24,1
+118,SKU-SPO-0118,ProStrike Compression Tights,30,ProStrike,1199.0,748.73,2024-11-04,1
+119,SKU-SPO-0119,TrailPeak Sports Bra,30,TrailPeak,799.0,465.52,2024-06-23,1
+120,SKU-SPO-0120,ProStrike Gym Shorts,30,ProStrike,599.0,433.65,2024-06-24,1

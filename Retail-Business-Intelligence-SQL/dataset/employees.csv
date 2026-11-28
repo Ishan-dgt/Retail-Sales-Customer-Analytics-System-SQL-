@@ -1,0 +1,78 @@
+employee_id,first_name,last_name,email,job_title,store_id,manager_id,hire_date,salary
+1,Madhuri,Shah,madhuri.shah1@retailco.example,Director - Retail Operations,\N,\N,2018-01-05,4200000.0
+2,Anirban,Verma,anirban.verma2@retailco.example,Regional Manager,\N,1,2019-10-23,1800000.0
+3,Saanvi,Sen,saanvi.sen3@retailco.example,Regional Manager,\N,1,2019-02-11,1800000.0
+4,Debjani,Ghosh,debjani.ghosh4@retailco.example,Regional Manager,\N,1,2018-12-26,1800000.0
+5,Yash,Yadav,yash.yadav5@retailco.example,Regional Manager,\N,1,2019-03-02,1800000.0
+6,Sourav,Gupta,sourav.gupta6@retailco.example,Store Manager,1,4,2019-02-13,935798.67
+7,Lakshmi,Patel,lakshmi.patel7@retailco.example,Sales Associate,1,6,2022-03-31,399124.83
+8,Swati,Jain,swati.jain8@retailco.example,Sales Associate,1,6,2025-02-26,406625.9
+9,Subham,Kumar,subham.kumar9@retailco.example,Sales Associate,1,6,2021-11-22,348594.71
+10,Suresh,Dutta,suresh.dutta10@retailco.example,Sales Associate,1,6,2021-06-06,297636.04
+11,Aditi,Das,aditi.das11@retailco.example,Sales Associate,1,6,2022-02-09,258210.2
+12,Meera,Yadav,meera.yadav12@retailco.example,Store Manager,2,5,2018-05-02,817030.99
+13,Pallavi,Nair,pallavi.nair13@retailco.example,Senior Sales Associate,2,12,2024-06-20,351496.83
+14,Meera,Gupta,meera.gupta14@retailco.example,Sales Associate,2,12,2021-05-31,298460.33
+15,Subham,Kumar,subham.kumar15@retailco.example,Sales Associate,2,12,2021-09-11,385888.99
+16,Sunita,Banerjee,sunita.banerjee16@retailco.example,Senior Sales Associate,2,12,2021-07-09,394691.29
+17,Rohan,Roy,rohan.roy17@retailco.example,Sales Associate,2,12,2024-10-26,389557.9
+18,Saanvi,Kulkarni,saanvi.kulkarni18@retailco.example,Store Manager,3,2,2017-12-21,863473.09
+19,Rohan,Verma,rohan.verma19@retailco.example,Sales Associate,3,18,2025-05-31,286640.06
+20,Karthik,Singh,karthik.singh20@retailco.example,Senior Sales Associate,3,18,2022-11-24,388474.82
+21,Suresh,Yadav,suresh.yadav21@retailco.example,Sales Associate,3,18,2022-07-14,380860.62
+22,Neha,Yadav,neha.yadav22@retailco.example,Sales Associate,3,18,2024-08-02,413683.43
+23,Tanvi,Kumar,tanvi.kumar23@retailco.example,Sales Associate,3,18,2023-10-31,359586.91
+24,Shreya,Banerjee,shreya.banerjee24@retailco.example,Store Manager,4,3,2019-08-11,910874.58
+25,Madhuri,Rao,madhuri.rao25@retailco.example,Sales Associate,4,24,2023-04-19,266698.24
+26,Yash,Kumar,yash.kumar26@retailco.example,Sales Associate,4,24,2021-02-19,361982.69
+27,Aditya,Rao,aditya.rao27@retailco.example,Senior Sales Associate,4,24,2022-03-30,396434.89
+28,Priya,Rao,priya.rao28@retailco.example,Sales Associate,4,24,2023-12-23,275575.21
+29,Shreya,Singh,shreya.singh29@retailco.example,Senior Sales Associate,4,24,2021-07-17,284853.03
+30,Rohan,Mukherjee,rohan.mukherjee30@retailco.example,Store Manager,5,3,2020-01-15,851211.82
+31,Aditya,Nair,aditya.nair31@retailco.example,Sales Associate,5,30,2021-05-29,338284.19
+32,Riya,Pillai,riya.pillai32@retailco.example,Sales Associate,5,30,2022-10-20,351905.11
+33,Reyansh,Sen,reyansh.sen33@retailco.example,Sales Associate,5,30,2021-10-04,269424.75
+34,Aarav,Gupta,aarav.gupta34@retailco.example,Sales Associate,5,30,2025-04-25,306618.81
+35,Aditya,Das,aditya.das35@retailco.example,Sales Associate,5,30,2023-08-13,287843.91
+36,Rituparna,Jain,rituparna.jain36@retailco.example,Store Manager,6,3,2020-10-06,831792.1
+37,Pallavi,Verma,pallavi.verma37@retailco.example,Sales Associate,6,36,2021-06-02,288586.24
+38,Vihaan,Verma,vihaan.verma38@retailco.example,Sales Associate,6,36,2022-07-19,268525.51
+39,Anirban,Pillai,anirban.pillai39@retailco.example,Sales Associate,6,36,2023-07-13,392252.56
+40,Sunita,Mehta,sunita.mehta40@retailco.example,Sales Associate,6,36,2022-03-18,371151.4
+41,Aarav,Chatterjee,aarav.chatterjee41@retailco.example,Sales Associate,6,36,2023-03-27,380665.98
+42,Ishita,Rao,ishita.rao42@retailco.example,Store Manager,7,5,2021-03-19,841507.29
+43,Rahul,Desai,rahul.desai43@retailco.example,Sales Associate,7,42,2023-01-12,262051.71
+44,Ananya,Joshi,ananya.joshi44@retailco.example,Sales Associate,7,42,2024-06-19,362301.94
+45,Swati,Das,swati.das45@retailco.example,Sales Associate,7,42,2021-09-03,244308.05
+46,Riya,Gupta,riya.gupta46@retailco.example,Sales Associate,7,42,2021-04-18,264053.7
+47,Tanvi,Iyer,tanvi.iyer47@retailco.example,Sales Associate,7,42,2022-03-18,401214.81
+48,Debashis,Mishra,debashis.mishra48@retailco.example,Store Manager,8,5,2021-09-02,846258.81
+49,Sayani,Nair,sayani.nair49@retailco.example,Sales Associate,8,48,2023-12-11,245159.85
+50,Sayani,Bose,sayani.bose50@retailco.example,Sales Associate,8,48,2024-08-12,302190.1
+51,Suresh,Mishra,suresh.mishra51@retailco.example,Sales Associate,8,48,2021-10-02,333034.59
+52,Meera,Verma,meera.verma52@retailco.example,Sales Associate,8,48,2024-07-17,410502.35
+53,Rahul,Chatterjee,rahul.chatterjee53@retailco.example,Sales Associate,8,48,2024-07-12,352131.51
+54,Siddharth,Mukherjee,siddharth.mukherjee54@retailco.example,Store Manager,9,2,2022-02-10,972914.89
+55,Reyansh,Sen,reyansh.sen55@retailco.example,Senior Sales Associate,9,54,2022-03-12,307454.72
+56,Nikhil,Pillai,nikhil.pillai56@retailco.example,Sales Associate,9,54,2022-03-12,418983.73
+57,Neha,Yadav,neha.yadav57@retailco.example,Sales Associate,9,54,2024-07-30,323186.03
+58,Rahul,Ghosh,rahul.ghosh58@retailco.example,Sales Associate,9,54,2023-09-17,296875.36
+59,Reyansh,Joshi,reyansh.joshi59@retailco.example,Sales Associate,9,54,2024-11-14,378946.45
+60,Nandini,Das,nandini.das60@retailco.example,Store Manager,10,2,2022-07-26,721529.35
+61,Sourav,Bose,sourav.bose61@retailco.example,Sales Associate,10,60,2022-08-25,307340.04
+62,Arjun,Joshi,arjun.joshi62@retailco.example,Sales Associate,10,60,2022-08-25,297431.9
+63,Riya,Desai,riya.desai63@retailco.example,Sales Associate,10,60,2023-05-06,365550.25
+64,Sneha,Nair,sneha.nair64@retailco.example,Sales Associate,10,60,2023-03-07,289967.49
+65,Reyansh,Desai,reyansh.desai65@retailco.example,Sales Associate,10,60,2022-08-25,265656.23
+66,Madhuri,Chowdhury,madhuri.chowdhury66@retailco.example,Store Manager,11,4,2022-12-31,895899.7
+67,Kabir,Chatterjee,kabir.chatterjee67@retailco.example,Sales Associate,11,66,2023-01-30,318535.81
+68,Aarav,Iyer,aarav.iyer68@retailco.example,Sales Associate,11,66,2023-09-15,362697.85
+69,Pallavi,Sharma,pallavi.sharma69@retailco.example,Sales Associate,11,66,2023-01-30,409842.48
+70,Manoj,Mishra,manoj.mishra70@retailco.example,Sales Associate,11,66,2025-06-06,403523.95
+71,Aarav,Kulkarni,aarav.kulkarni71@retailco.example,Senior Sales Associate,11,66,2023-01-30,327489.65
+72,Riya,Banerjee,riya.banerjee72@retailco.example,Store Manager,12,4,2023-07-22,781794.29
+73,Meera,Mukherjee,meera.mukherjee73@retailco.example,Sales Associate,12,72,2023-08-21,330516.79
+74,Ishita,Mukherjee,ishita.mukherjee74@retailco.example,Sales Associate,12,72,2023-10-29,242944.45
+75,Ishita,Bose,ishita.bose75@retailco.example,Sales Associate,12,72,2023-08-21,295021.0
+76,Aditi,Singh,aditi.singh76@retailco.example,Senior Sales Associate,12,72,2023-08-21,380265.81
+77,Priya,Dutta,priya.dutta77@retailco.example,Sales Associate,12,72,2023-08-21,264191.07

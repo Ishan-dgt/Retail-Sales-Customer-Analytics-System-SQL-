@@ -1,0 +1,31 @@
+category_id,category_name,parent_category_id
+1,Electronics,\N
+2,Fashion,\N
+3,Home & Kitchen,\N
+4,Grocery,\N
+5,Beauty & Personal Care,\N
+6,Sports & Fitness,\N
+7,Mobiles,1
+8,Laptops,1
+9,Audio,1
+10,Electronics Accessories,1
+11,Mens Wear,2
+12,Womens Wear,2
+13,Footwear,2
+14,Fashion Accessories,2
+15,Cookware,3
+16,Kitchen Appliances,3
+17,Furniture,3
+18,Home Decor,3
+19,Staples,4
+20,Snacks & Beverages,4
+21,Packaged Foods,4
+22,Health Foods,4
+23,Skincare,5
+24,Haircare,5
+25,Makeup,5
+26,Fragrance & Grooming,5
+27,Fitness Equipment,6
+28,Outdoor & Camping,6
+29,Team Sports,6
+30,Sportswear,6

@@ -1,0 +1,13 @@
+store_id,store_name,city,state,region,opening_date,store_size_sqft
+1,Kolkata Salt Lake,Kolkata,West Bengal,East,2019-03-15,14000
+2,Mumbai Andheri,Mumbai,Maharashtra,West,2018-06-01,18000
+3,Delhi Connaught Place,Delhi,Delhi,North,2018-01-20,17000
+4,Bengaluru Indiranagar,Bengaluru,Karnataka,South,2019-09-10,16000
+5,Chennai T Nagar,Chennai,Tamil Nadu,South,2020-02-14,13000
+6,Hyderabad Banjara Hills,Hyderabad,Telangana,South,2020-11-05,13500
+7,Pune Koregaon Park,Pune,Maharashtra,West,2021-04-18,11000
+8,Ahmedabad CG Road,Ahmedabad,Gujarat,West,2021-10-02,10500
+9,Jaipur MI Road,Jaipur,Rajasthan,North,2022-03-12,9500
+10,Lucknow Hazratganj,Lucknow,Uttar Pradesh,North,2022-08-25,9000
+11,Bhubaneswar Saheed Nagar,Bhubaneswar,Odisha,East,2023-01-30,8000
+12,Guwahati GS Road,Guwahati,Assam,East,2023-08-21,7500
